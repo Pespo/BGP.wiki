@@ -1,0 +1,1 @@
+J'ai retrouvé un site intéressant qui parle de grille en Hexa, de génération procédurale, de path finding et autre, que j'avais mis de côté quand je travaillais chez Neko : http://www.redblobgames.com/
